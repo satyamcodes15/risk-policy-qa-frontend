@@ -1,6 +1,6 @@
 import { useState, useRef, useEffect } from "react";
 
-const API_URL = "http://localhost:8000/api/query";
+const API_URL = "https://risk-policy-ai-backend.onrender.com/";
 
 const SAMPLES = {
   "🇮🇳 Indian Laws": [

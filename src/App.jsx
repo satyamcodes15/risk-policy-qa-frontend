@@ -291,7 +291,7 @@ function Settings({ settings, setSettings }) {
       ))}
 
       <div style={{ display:"flex", justifyContent:"flex-end", gap:10 }}>
-        <button onClick={()=>setSettings({ apiUrl:"http://localhost:8000/api/query", model:"llama-3.3-70b-versatile", showConfidence:true, showIndian:true, showTimestamp:true, autoSwitch:true, highThreshold:60, critThreshold:80 })}
+        <button onClick={()=>setSettings({ apiUrl:"https://risk-policy-ai-backend.onrender.com/api/query", model:"llama-3.3-70b-versatile", showConfidence:true, showIndian:true, showTimestamp:true, autoSwitch:true, highThreshold:60, critThreshold:80 })}
           style={{ padding:"10px 20px", background:"rgba(255,255,255,0.05)", border:"1px solid rgba(255,255,255,0.1)", borderRadius:12, color:"#94a3b8", fontSize:13, cursor:"pointer", fontFamily:"inherit" }}>
           Reset Defaults
         </button>
@@ -314,7 +314,7 @@ export default function App() {
   const [tab, setTab]       = useState("query");
   const [sampleTab, setSampleTab] = useState("🇮🇳 Indian Laws");
   const [settings, setSettings] = useState({
-    apiUrl:"http://localhost:8000/api/query",
+    apiUrl:"https://risk-policy-ai-backend.onrender.com/api/query",
     model:"llama-3.3-70b-versatile",
     showConfidence:true,
     showIndian:true,
